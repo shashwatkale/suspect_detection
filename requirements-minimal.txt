@@ -1,0 +1,14 @@
+# Minimal requirements for local development
+fastapi==0.104.1
+uvicorn==0.24.0
+streamlit==1.28.1
+sqlalchemy==2.0.23
+opencv-python>=4.8.0
+ultralytics>=8.1.0
+torch>=2.2.0
+transformers>=4.35.0
+Pillow>=10.0.0
+requests==2.31.0
+pydantic==2.5.0
+fuzzywuzzy==0.18.0
+python-levenshtein==0.23.0
